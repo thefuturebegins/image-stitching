@@ -1,4 +1,4 @@
-# ImageStitching
+# image-stitching
 A solution for images stitchinging based on Sift, kd-tree, RANSAC and Multi-band Blending.  
 Based on [CImg Library](http://cimg.eu/) and [Vlfeat library](http://www.vlfeat.org/).
 
